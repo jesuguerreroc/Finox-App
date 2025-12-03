@@ -1,0 +1,53 @@
+name: finox
+description: Aplicación de finanzas personales con IA
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.1.0
+  flutter_dotenv: ^5.1.0
+  speech_to_text: ^6.6.0
+  # Firebase
+  firebase_core: ^3.8.1
+  firebase_auth: ^5.3.3
+  cloud_firestore: ^5.5.2
+  firebase_storage: ^12.3.6
+  
+  # UI & Navigation
+  cupertino_icons: ^1.0.8
+  
+  # Almacenamiento local
+  shared_preferences: ^2.3.3
+  
+  # Formateo y utilidades
+  intl: ^0.19.0
+  
+  # Gráficos
+  fl_chart: ^0.69.2
+  
+  # Selector de imágenes
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+  
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logofinox.png"
+
+flutter:
+  assets:
+    - assets/logofinox.png
+    - .env
+  uses-material-design: true
